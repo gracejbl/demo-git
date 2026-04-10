@@ -1,0 +1,117 @@
+    1  cd
+    2  \\
+    3  ..
+    4  cd Users\
+    5  cd USER\
+    6  PYTHON
+    7  python
+    8  git --version
+    9  git help
+   10  git help config
+   11  which git
+   12  git config --global --list
+   13  cd ~ home
+   14  cd %HOME
+   15  cd %HOMEPATH%
+   16  cd git
+   17  cat .gitconfig 
+   18  nano.gitconfig 
+   19  nano .gitconfig 
+   20  cd Desktop\
+   21  his
+   22  git config --global --edit
+   23  git config --list --show-origin
+   24  git config --list
+   25  dir /a
+   26  cd .git
+   27  dir
+   28  git status -s
+   29  git config --global color.ur auto
+   30  git config --global core.autocrlf true
+   31  git config --list
+   32  git config --list --show-origin
+   33  git config --global --edit
+   34  cd "C:\Users\USER\Desktop\mon-premier-projet"
+   35  cd Desktop
+   36  mon-premier-projet
+   37  cd mon-premier-projet
+   38  ls -la
+   39  mkdir demo-git
+   40  cd demo-git\
+   41  touch index.html
+   42  echo 
+   43  echo <h1> hello world!</h1> > index.html
+   44  echo '<h1> hello world!</h1>' > index.html
+   45  cat index.html
+   46  echo '<h1> hello world!</h1>' >> index.html
+   47  echo "<h1> hello world!</h1>" >> index.html
+   48  nano index.html
+   49  code .
+   50  git add index.html
+   51  touch index.js
+   52  git commit
+   53  git commit -m " commit d'initialisation avec index.html"
+   54  code
+   55  git add .\
+   56  git commit -m "ajout du code js"
+   57  git checkout dev
+   58  git help checkout
+   59  git checkout -b dev
+   60  git checkout master
+   61  git checkout main_git
+   62  git status 
+   63  git restore index.html
+   64  ls -a
+   65  git log
+   66  git checkout 270f5
+   67  git checkout 270f5bb
+   68  git checkout 270f5bb --index.js
+   69  ls
+   70  cd devoir.txt
+   71  cd ..
+   72  pwd
+   73  mkdir nom-dossier
+   74  rm -r dossier
+   75  touch fichier.txt
+   76  cd ~
+   77  cd .
+   78  tree
+   79  touch test.csv
+   80  cp test.csv test.csv
+   81  cp test.csv test(1).csv
+   82  mv test.csv test(2).csv
+   83  rm test(1).csv
+   84  rm -r nom-dossier
+   85  cat test(2).csv
+   86  less fichier.txt
+   87  more fichier.txt
+   88  head fichier.txt
+   89  tail fichier.txt
+   90  find . -name "cdp_consolide"
+   91  find . -name "test(2).csv"
+   92  dir /s test(2).csv
+   93  which commande
+   94  ps
+   95  top
+   96  ping google.com
+   97  curl url
+   98  echo "texte"
+   99  echo texte
+  100  date
+  101  whoami
+  102  uname -a
+  103  df -h
+  104  git init
+  105  git clone url
+  106  git config --global user.name "Josiane"
+  107  user.name
+  108  git config user.name
+  109  git config user.email
+  110  du -h
+  111  git statch pop
+  112  git stash pop
+  113  git branch -d nom_branche
+  114  git log --oneline
+  115  git gc
+  116  git clean -f
+  117  cd demo-git
